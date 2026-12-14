@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/identity.svg" width="100%" alt="Azizcan Daştan — Vulnerability Researcher at Greenbone" />
+<img width="100%" src="https://mark.sylphx.com/api/v1/mark/hero?type=aurora&amp;theme=forest&amp;text=Azizcan%20Da%C5%9Ftan&amp;desc=Vulnerability%20Researcher%20%40%20Greenbone" alt="Azizcan Daştan — Vulnerability Researcher at Greenbone"/>
 
-[Greenbone](https://www.greenbone.net/en/) · [Research blog](https://mileniumsec.com) · [Repositories](https://github.com/azqzazq1?tab=repositories)
+<a href="https://www.greenbone.net/en/"><img height="34" src="https://img.shields.io/badge/Greenbone-176b69?style=for-the-badge&amp;logo=greenbone&amp;logoColor=white" alt="Greenbone"/></a> <a href="https://mileniumsec.com"><img height="34" src="https://img.shields.io/badge/Research%20blog-176b69?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Research blog"/></a> <a href="https://github.com/azqzazq1?tab=repositories"><img height="34" src="https://img.shields.io/badge/Repositories-176b69?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"/></a>
 
 </div>
 
@@ -19,13 +19,13 @@ Vulnerability researcher at **Greenbone**, focused on vulnerability discovery, v
 | Research | Focus |
 | :--- | :--- |
 | **CVE-2026-7867** | Linux authorization and privilege boundaries; coordinated disclosure |
-| [**IceWarp — CVE-2025-14500**](https://mileniumsec.com/blog/icewarp-cve-2025-14500-root-cause-reverse-engineering) | Root cause analysis and reverse engineering |
-| [**eBPF Telemetry Redaction**](https://www.youtube.com/watch?v=5CiSSglRJeo&t=4s) | Integrity of runtime security observations |
-| [**Linux Integrity Drift (LID)**](https://github.com/azqzazq1/LID) | AppArmor security decision inputs and trust boundaries |
-| [**SunnyMapBPF**](https://github.com/azqzazq1/SunnyMapBPF) | Runtime integrity of eBPF security monitors · [DOI](https://doi.org/10.5281/zenodo.20413161) |
-| [**MCP36 PoC**](https://github.com/azqzazq1/mcp36-poc) | Public proof-of-concept research |
-| [**Judozi**](https://github.com/azqzazq1/judozi) | Linux kernel security research framework |
-| [**LXPEN**](https://github.com/azqzazq1/lxpen) | Hierarchical Probabilistic Decomposition · [DOI](https://doi.org/10.5281/zenodo.20366383) · [Algorithm](https://github.com/azqzazq1/lxpen/blob/main/docs/HPD-ALGORITHM.md) |
+| <a href="https://mileniumsec.com/blog/icewarp-cve-2025-14500-root-cause-reverse-engineering"><img height="34" src="https://img.shields.io/badge/IceWarp%20%E2%80%94%20CVE--2025--14500-176b69?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="IceWarp — CVE-2025-14500"/></a> | Root cause analysis and reverse engineering |
+| <a href="https://www.youtube.com/watch?v=5CiSSglRJeo&t=4s"><img height="34" src="https://img.shields.io/badge/eBPF%20Telemetry%20Redaction-176b69?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="eBPF Telemetry Redaction"/></a> | Integrity of runtime security observations |
+| <a href="https://github.com/azqzazq1/LID"><img height="34" src="https://img.shields.io/badge/Linux%20Integrity%20Drift%20(LID)-176b69?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Linux Integrity Drift (LID)"/></a> | AppArmor security decision inputs and trust boundaries |
+| <a href="https://github.com/azqzazq1/SunnyMapBPF"><img height="34" src="https://img.shields.io/badge/SunnyMapBPF-176b69?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SunnyMapBPF"/></a> | Runtime integrity of eBPF security monitors · [DOI](https://doi.org/10.5281/zenodo.20413161) |
+| <a href="https://github.com/azqzazq1/mcp36-poc"><img height="34" src="https://img.shields.io/badge/MCP36%20PoC-176b69?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="MCP36 PoC"/></a> | Public proof-of-concept research |
+| <a href="https://github.com/azqzazq1/judozi"><img height="34" src="https://img.shields.io/badge/Judozi-176b69?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Judozi"/></a> | Linux kernel security research framework |
+| <a href="https://github.com/azqzazq1/lxpen"><img height="34" src="https://img.shields.io/badge/LXPEN-176b69?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LXPEN"/></a> | Hierarchical Probabilistic Decomposition · [DOI](https://doi.org/10.5281/zenodo.20366383) · [Algorithm](https://github.com/azqzazq1/lxpen/blob/main/docs/HPD-ALGORITHM.md) |
 
 <details>
 <summary><b>LXPEN — experimental benchmark</b></summary>
@@ -42,34 +42,46 @@ Self-reported experimental results, not a general performance claim.
 
 ## Technical interests & ecosystem
 
+<div align="center">
+
 **Languages**
 
-![C](https://img.shields.io/badge/C-26332e?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-26332e?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-26332e?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-26332e?style=flat-square&logo=go&logoColor=white) ![Crystal](https://img.shields.io/badge/Crystal-26332e?style=flat-square&logo=crystal&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-26332e?style=flat-square&logo=gnubash&logoColor=white)
+<img height="68" src="https://skillicons.dev/icons?i=c,cpp,py,go,crystal,bash&amp;theme=dark" alt="c · cpp · py · go · crystal · bash"/>
 
-**Platforms & research ecosystem**
+**Platforms & infrastructure**
 
-![Parrot OS](https://img.shields.io/badge/Parrot%20OS-168b85?style=flat-square&logo=parrotsecurity&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-26332e?style=flat-square&logo=linux&logoColor=white) ![Debian](https://img.shields.io/badge/Debian-26332e?style=flat-square&logo=debian&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-26332e?style=flat-square&logo=windows&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-26332e?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-26332e?style=flat-square&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-26332e?style=flat-square&logo=git&logoColor=white)
+<img height="68" src="https://skillicons.dev/icons?i=linux,debian,windows,docker,kubernetes,git,aws&amp;theme=dark" alt="linux · debian · windows · docker · kubernetes · git · aws"/>
 
 **Research tooling of interest**
 
-![Ghidra](https://img.shields.io/badge/Ghidra-26332e?style=flat-square&logo=ghidra&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-26332e?style=flat-square&logo=wireshark&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-26332e?style=flat-square&logo=burpsuite&logoColor=white) ![eBPF](https://img.shields.io/badge/eBPF-26332e?style=flat-square&logo=ebpf&logoColor=white) ![OpenVAS](https://img.shields.io/badge/OpenVAS-26332e?style=flat-square&logo=openvas&logoColor=white)
+<img height="48" src="https://img.shields.io/badge/Ghidra-9b2828?style=for-the-badge&amp;logo=ghidra&amp;logoColor=white" alt="Ghidra"/> <img height="48" src="https://img.shields.io/badge/Wireshark-1679a7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/> <img height="48" src="https://img.shields.io/badge/Burp%20Suite-d85b23?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite"/>
+
+<img height="48" src="https://img.shields.io/badge/eBPF-655c27?style=for-the-badge&amp;logo=ebpf&amp;logoColor=white" alt="eBPF"/> <img height="48" src="https://img.shields.io/badge/OpenVAS-34794c?style=for-the-badge&amp;logo=openvas&amp;logoColor=white" alt="OpenVAS"/> <img height="48" src="https://img.shields.io/badge/Parrot%20OS-168b85?style=for-the-badge&amp;logo=parrotsecurity&amp;logoColor=white" alt="Parrot OS"/>
+
+</div>
 
 ## Outside research
 
 Favorite operating system: **Parrot OS**. Away from the keyboard, I occasionally train in combat sports and enjoy Team Fortress 2 and Dota 2.
 
-![Parrot OS](https://img.shields.io/badge/Parrot%20OS-168b85?style=flat-square&logo=parrotsecurity&logoColor=white) ![Team Fortress 2](https://img.shields.io/badge/Team%20Fortress%202-a65b36?style=flat-square&logo=steam&logoColor=white) ![Dota 2](https://img.shields.io/badge/Dota%202-a33b32?style=flat-square&logo=dota2&logoColor=white)
+<div align="center">
+
+<img height="48" src="https://img.shields.io/badge/Parrot%20OS-168b85?style=for-the-badge&amp;logo=parrotsecurity&amp;logoColor=white" alt="Parrot OS"/> <img height="48" src="https://img.shields.io/badge/Team%20Fortress%202-a65b36?style=for-the-badge&amp;logo=steam&amp;logoColor=white" alt="Team Fortress 2"/> <img height="48" src="https://img.shields.io/badge/Dota%202-a33b32?style=for-the-badge&amp;logo=dota2&amp;logoColor=white" alt="Dota 2"/>
+
+</div>
 
 *Sometimes the bug is in the documentation.*
 
 ## GitHub activity
 
 <div align="center">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=azqzazq1&amp;theme=github_dark" alt="GitHub statistics" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azqzazq1&amp;theme=github_dark" alt="Repository languages" />
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=azqzazq1&amp;theme=github_dark" alt="Contribution history" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=azqzazq1&amp;theme=vue" alt="GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=azqzazq1&amp;theme=vue" alt="Repository languages" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=azqzazq1&amp;theme=vue" alt="Contribution history" />
 </div>
 
 ---
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102b2c,50:176b69,100:70bba0&amp;height=95&amp;section=footer" alt=""/>
 
 <sub>Personal research and opinions are my own, not official statements by my employer.</sub>
