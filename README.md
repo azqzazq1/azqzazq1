@@ -18,7 +18,7 @@ Vulnerability researcher at **Greenbone**, focused on vulnerability discovery, v
 
 | Research | Focus |
 | :--- | :--- |
-| **CVE-2026-7867** | Linux authorization and privilege boundaries; coordinated disclosure |
+| <img height="34" src="https://img.shields.io/badge/CVE--2026--7867-176b69?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="CVE-2026-7867"/> | Linux authorization and privilege boundaries; coordinated disclosure |
 | <a href="https://mileniumsec.com/blog/icewarp-cve-2025-14500-root-cause-reverse-engineering"><img height="34" src="https://img.shields.io/badge/IceWarp%20%E2%80%94%20CVE--2025--14500-176b69?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="IceWarp — CVE-2025-14500"/></a> | Root cause analysis and reverse engineering |
 | <a href="https://www.youtube.com/watch?v=5CiSSglRJeo&t=4s"><img height="34" src="https://img.shields.io/badge/eBPF%20Telemetry%20Redaction-176b69?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="eBPF Telemetry Redaction"/></a> | Integrity of runtime security observations |
 | <a href="https://github.com/azqzazq1/LID"><img height="34" src="https://img.shields.io/badge/Linux%20Integrity%20Drift%20(LID)-176b69?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Linux Integrity Drift (LID)"/></a> | AppArmor security decision inputs and trust boundaries |
@@ -66,7 +66,7 @@ Away from the keyboard, I occasionally train in combat sports and enjoy Team For
 
 <div align="center">
 
-<img height="48" src="https://img.shields.io/badge/Team%20Fortress%202-a65b36?style=for-the-badge&amp;logo=steam&amp;logoColor=white" alt="Team Fortress 2"/> <img height="48" src="https://img.shields.io/badge/Dota%202-a33b32?style=for-the-badge&amp;logo=dota2&amp;logoColor=white" alt="Dota 2"/>
+<a href="https://store.steampowered.com/app/440/Team_Fortress_2/"><img width="44%" src="https://cdn.cloudflare.steamstatic.com/steam/apps/440/header.jpg" alt="Team Fortress 2 official game artwork and logo"/></a> &nbsp; <a href="https://store.steampowered.com/app/570/Dota_2/"><img width="44%" src="https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg" alt="Dota 2 official game artwork and logo"/></a>
 
 </div>
 
